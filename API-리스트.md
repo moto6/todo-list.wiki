@@ -13,8 +13,9 @@
 |7| 카드 수정하기 |PUT|/board/lists/{id}| JSON  |O|
 |8| 카드 삭제하기 |DELETE|/board/lists/{id}| TRUE/FALSE |O|
 
-> 7 ) 카드 수정하기 POST >> PUT 메서드로 변경
->> 예시) 보낼때 넣어 줄 JSON 데이터 샘플
+### API 사용 도움말 
+- 7번 항목 카드 수정하기 POST >> PUT 메서드로 변경
+  - 예시) 보낼때 넣어 줄 JSON 데이터 샘플
   ```
   {
     "title" : "밤이되면티비가내유일한친구",
