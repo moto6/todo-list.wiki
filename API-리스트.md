@@ -8,10 +8,10 @@
 |2| todo 목록 조회|GET|/board/todo|JSON|O|
 |3| progress 목록 조회|GET|/board/progress|JSON|O|
 |4| done 목록 조회|GET|/board/done|JSON|O|
-|5| 카드 생성하기 | POST |/board/lists|JSON|O|
+|5| 카드 생성하기 | POST |/board/lists| TRUE/FALSE |O|
 |6| 카드 내용보기 |GET|/board/{id}|JSON|O|
 |7| 카드 수정하기 |PUT|/board/lists/{id}| JSON  |O|
-|8| 카드 삭제하기 |DELETE|/board/lists/{id}| JSON |O|
+|8| 카드 삭제하기 |DELETE|/board/lists/{id}| TRUE/FALSE |O|
 
 > 7 ) 카드 수정하기 POST >> PUT 메서드로 변경
 
