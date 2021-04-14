@@ -68,9 +68,9 @@
 <br> <br> 
 
 # 미뤄둠 : 우선순위 변경
-| 기능 | 메서드 | url | 설명|
+| 기능 | 메서드 | url | 완료|
 |:---:|:---:|:---:|:---:|
-| 포스트 우선순위 변경|POST|/board/{id}?order=#||
-| 포스트 이동+우선순위 변경|POST|/board/{id}?order=#?move=#||
+| 포스트 우선순위 변경|POST|/board/{id}?order=#|O|
+| 포스트 이동+우선순위 변경|POST|/board/{id}?order=#?move=#|O|
 ||||
 
