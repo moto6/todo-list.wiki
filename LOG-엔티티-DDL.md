@@ -1,4 +1,4 @@
-```
+```sql
 CREATE TABLE `log` (
   `id` INT NOT NULL AUTO_INCREMENT,
   `title` VARCHAR(45) NOT NULL,
